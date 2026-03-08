@@ -1,0 +1,5 @@
+name: arc_collab_env
+version: "1.0.0"
+description: "ARC Collective: Multi-Agent Collaborative ARC-AGI Solver"
+action: ArcCollabAction
+observation: ArcCollabObservation
